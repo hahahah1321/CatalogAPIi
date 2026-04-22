@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "Новый профиль",
+    "Projects": [
+      {
+        "Path": "ПР2\\ПР2.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "..\\ПР1\\ПР1\\CatalogAPI.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]
